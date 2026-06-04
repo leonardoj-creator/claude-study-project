@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "command": "/Users/leonardojorente/.nvm/versions/node/v24.16.0/bin/npx",
+      "args": ["@playwright/mcp@latest"]
+    }
+  }
+}
